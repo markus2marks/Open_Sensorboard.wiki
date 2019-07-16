@@ -8,4 +8,4 @@ Folgende Sensoren werden in dem System verwendet:
 * Geschwindigkeitsensor MS4525DO
 * Variometer MS5803-01BA
 
-Als Prozessor wird wird STM32F745 verwendet. 
+Als Prozessor wird STM32F745 verwendet. 
